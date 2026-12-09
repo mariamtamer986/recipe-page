@@ -5,13 +5,14 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
+
+    font-family: "Outfit", sans-serif;
+    color: #5F564D;
 }
 
 .card {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
-    justify-content: center;
 
     background-color: white;
     border-radius: 20px;
@@ -23,10 +24,9 @@ body {
 }
 
 .card img {
-    border-radius: 20px;
+    border-radius: 10px;
     width: 100%;
     align-self: center;
-    border-radius: 10px;
 }
 
 .card .title {
@@ -36,6 +36,36 @@ body {
     font-size: 40px;
     line-height: 100%;
     letter-spacing: 0px;
+    color: #312E2C;
+}
+
+.card .sub-title {
+    font-family: "Young Serif", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: #854632;
+}
+
+.card .prep {
+    background-color: #FFF7FB;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.card .prep .sub-title {
+    color: #7A284E;
+    font-family: "Outfit", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 100%;
+    letter-spacing: 0px;
+}
+
+.prep ul li::marker, .card ul li::marker, .card ol li::marker {
+  color: #7A284E;
 }
 
 .attribution { 
