@@ -10,6 +10,21 @@ body {
     color: #5F564D;
 }
 
+hr {
+    margin: 0px;
+    border: 0px;
+    border-top: 0.1px solid #E3DDD7;
+}
+
+section ol, section ul {
+    padding-left: 10px;
+}
+
+li {
+    padding-left: 20px;
+    margin: 10px;
+}
+
 .card {
     display: flex;
     flex-direction: column;
@@ -64,8 +79,14 @@ body {
     letter-spacing: 0px;
 }
 
-.prep ul li::marker, .card ul li::marker, .card ol li::marker {
-  color: #7A284E;
+.prep ul li::marker, .card ul li::marker {
+    color: #7A284E;
+    font-size: 10px;
+}
+
+.card ol li::marker {
+    font-weight: 700;
+    color: #7A284E;
 }
 
 .attribution { 
