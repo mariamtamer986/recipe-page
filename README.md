@@ -26,7 +26,7 @@ A single recipe page for a simple omelette. It has a desktop card layout and a f
 ### Links
 
 - Solution URL: [Github Repo](https://github.com/mariamtamer986/recipe-page)
-- Live Site URL: [Live site URL]()
+- Live Site URL: [Live site URL](https://mariamtamer986.github.io/recipe-page/)
 
 ## My process
 
